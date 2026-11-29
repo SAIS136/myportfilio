@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" style="scroll-padding-top: 5rem;">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Zaw Lin Phyo | Full-Stack Web Developer</title>
+  <!-- style.css -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <meta name="description" content="Portfolio of Sai Zaw Lin Phyo — Full-Stack Web Developer specializing in HTML, JavaScript, PHP, Laravel, and real-time apps." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            neon: {
+              cyan: "#22d3ee",
+              purple: "#c084fc",
+              pink: "#f472b6",
+            },
+          },
+          boxShadow: {
+            glow: "0 0 24px rgba(34, 211, 238, 0.35)",
+            "glow-lg": "0 0 40px rgba(192, 132, 252, 0.45)",
+          },
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <!-- google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <!-- jquery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- app.js -->
+  <script src="./assets/js/app.js"></script>
+
+</head>
+<body class="font-sans antialiased">
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="shape shape-square"></div>
+    <div class="shape shape-circle"></div>
+    <div class="shape-tri"></div>
+  </div>
+
+  <!-- start header -->
+  <header class="glass-nav sticky top-0 z-50">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3" aria-label="Primary">
+      <a href="#home" class="flex items-center gap-2 text-lg font-extrabold tracking-tight">
+        <span class="grid h-9 w-9 place-items-center rounded-lg bg-gradient-to-br from-cyan-400 to-purple-500 text-slate-900 shadow-glow">SZ</span>
+        <span class="hidden sm:inline">Sai Zaw Lin Phyo</span>
+      </a>
+      <button id="nav-toggle" class="md:hidden text-xl text-cyan-300" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul id="nav-links" class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <ul id="mobile-menu" class="md:hidden hidden flex-col gap-1 border-t border-cyan-500/20 px-4 pb-4 pt-2 text-sm">
+      <li><a class="block rounded-lg px-3 py-2 hover:bg-slate-800" href="#home">Home</a></li>
+      <li><a class="block rounded-lg px-3 py-2 hover:bg-slate-800" href="#skills">Skills</a></li>
+      <li><a class="block rounded-lg px-3 py-2 hover:bg-slate-800" href="#projects">Projects</a></li>
+      <li><a class="block rounded-lg px-3 py-2 hover:bg-slate-800" href="#education">Education</a></li>
+      <li><a class="block rounded-lg px-3 py-2 hover:bg-slate-800" href="#contact">Contact</a></li>
+    </ul>
+  </header>
+  <!-- end header -->
+
+  <main>
+    <section id="home" class="relative mx-auto max-w-6xl px-4 py-24 md:py-32">
+      <p class="mb-3 text-sm uppercase tracking-[0.25em] text-cyan-300">Welcome to my universe</p>
+      <h1 class="text-4xl font-extrabold leading-tight sm:text-5xl md:text-6xl">
+        Sai Zaw Lin Phyo
+      </h1>
+      <p class="mt-3 text-xl text-purple-300 md:text-2xl">Full-Stack Web Developer</p>
+      <p class="mt-5 min-h-[2rem] text-lg text-slate-300">
+        <span id="typewriter"></span><span class="cursor-blink" aria-hidden="true"></span>
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="./docs/cvform.pdf" download class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500 px-6 py-3 font-semibold text-slate-900 shadow-glow transition hover:scale-105">
+          <i class="fa-solid fa-download"></i> Download CV
+        </a>
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-cyan-400/60 px-6 py-3 font-semibold text-cyan-200 transition hover:bg-cyan-400/10 hover:shadow-glow">
+          <i class="fa-regular fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+      <div class="mt-10 flex gap-4 text-xl text-slate-400">
+        <a href="https://github.com/SAIS136" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/sai-zaw-lin-phyo-180395284" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:saizawlinphyo@gmail.com" class="hover:text-cyan-300" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </section>
+
+    <section id="skills" class="mx-auto max-w-6xl px-4 py-20">
+      <h2 class="mb-2 text-3xl font-bold">Skills Dashboard</h2>
+      <p class="mb-10 text-slate-400">Interactive stack cards — hover for neon glow.</p>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="neon-card rounded-2xl p-6">
+          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-400/15 text-cyan-300">
+            <i class="fa-solid fa-code text-xl"></i>
+          </div>
+          <h3 class="mb-4 text-lg font-semibold">Frontend</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">HTML</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">CSS</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">JavaScript</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">jQuery</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Bootstrap</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Tailwind CSS</span>
+          </div>
+        </article>
+        <article class="neon-card rounded-2xl p-6">
+          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-purple-400/15 text-purple-300">
+            <i class="fa-solid fa-server text-xl"></i>
+          </div>
+          <h3 class="mb-4 text-lg font-semibold">Backend</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">PHP</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Laravel</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Python</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Socket.io</span>
+          </div>
+        </article>
+        <article class="neon-card rounded-2xl p-6">
+          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-pink-400/15 text-pink-300">
+            <i class="fa-solid fa-database text-xl"></i>
+          </div>
+          <h3 class="mb-4 text-lg font-semibold">Database &amp; APIs</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">MySQL</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">MongoDB</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Firebase</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">JSON</span>
+          </div>
+        </article>
+        <article class="neon-card rounded-2xl p-6">
+          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-400/15 text-emerald-300">
+            <i class="fa-solid fa-layer-group text-xl"></i>
+          </div>
+          <h3 class="mb-4 text-lg font-semibold">Other</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Git</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">GitHub</span>
+            <span class="skill-chip rounded-full bg-slate-800 px-3 py-1 text-xs">Networking</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="mx-auto max-w-6xl px-4 py-20">
+      <h2 class="mb-2 text-3xl font-bold">Experience &amp; Projects</h2>
+      <p class="mb-10 text-slate-400">Selected work and concepts currently in motion.</p>
+      <div class="grid gap-6 md:grid-cols-3">
+        <article class="neon-card flex flex-col overflow-hidden rounded-2xl">
+          <div class="relative h-40 bg-gradient-to-br from-cyan-500/40 to-slate-900">
+            <i class="fa-brands fa-telegram absolute right-4 top-4 text-3xl text-white/70"></i>
+            <span class="absolute bottom-3 left-4 rounded-full bg-cyan-400/20 px-3 py-1 text-xs text-cyan-200">Featured</span>
+          </div>
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="text-xl font-semibold">Telegram Attendance Bot</h3>
+            <p class="mt-3 flex-1 text-sm leading-relaxed text-slate-300">
+              A conversational Telegram bot built with Python and MongoDB that lets students submit class attendance quickly and view their attendance history directly inside chat. Designed with a step-by-step conversation flow, input validation, and structured database storage.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-purple-200">
+              <span>Python</span><span>python-telegram-bot</span><span>pymongo</span>
+            </div>
+          </div>
+        </article>
+        <article class="neon-card flex flex-col overflow-hidden rounded-2xl">
+          <div class="relative h-40 bg-gradient-to-br from-purple-500/40 to-slate-900">
+            <i class="fa-solid fa-bolt absolute right-4 top-4 text-3xl text-white/70"></i>
+            <span class="absolute bottom-3 left-4 rounded-full bg-purple-400/20 px-3 py-1 text-xs text-purple-200">In progress</span>
+          </div>
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="text-xl font-semibold">Real-Time Chatroom & Admin Dashboard</h3>
+            <p class="mt-3 flex-1 text-sm leading-relaxed text-slate-300">
+              A real-time multi-room chat application and live monitoring dashboard built with Node.js, Express, and Socket.IO. Users can customize profiles, switch across department rooms, see live typing indicators, and receive instant announcements, while admins monitor active users, room traffic, recent messages, and activity logs in real time.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-purple-200">
+              <span>Node.js</span><span>Express.js</span><span>Socket.io</span>
+            </div>
+          </div>
+        </article>
+        <article class="neon-card flex flex-col overflow-hidden rounded-2xl">
+          <div class="relative h-40 bg-gradient-to-br from-pink-500/40 to-slate-900">
+            <i class="fa-solid fa-briefcase absolute right-4 top-4 text-3xl text-white/70"></i>
+            <span class="absolute bottom-3 left-4 rounded-full bg-pink-400/20 px-3 py-1 text-xs text-pink-200">Experience</span>
+          </div>
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="text-xl font-semibold">Beyond Code — Real-World Operations & Client Experience</h3>
+            <p class="mt-3 flex-1 text-sm leading-relaxed text-slate-300">
+              Before focusing full-time on web development, I gained hands-on experience across RGL Logistics (Truck Marshal Department), Mahar Net WiFi marketing, mobile phone services, and currency exchange (money changer).
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="mx-auto max-w-6xl px-4 py-20">
+      <h2 class="mb-2 text-3xl font-bold">Education &amp; Languages</h2>
+      <p class="mb-10 text-slate-400">Foundations and communication skills.</p>
+      <div class="grid gap-6 md:grid-cols-2">
+        <article class="neon-card rounded-2xl p-6">
+          <div class="mb-3 flex items-center gap-3 text-cyan-300">
+            <i class="fa-solid fa-graduation-cap text-2xl"></i>
+            <h3 class="text-lg font-semibold text-white">Education</h3>
+          </div>
+          <p class="text-lg font-medium">Matriculation Examination</p>
+          <p class="mt-1 text-sm text-slate-400">Passed with Mathematics Distinction</p>
+        </article>
+        <article class="neon-card rounded-2xl p-6">
+          <div class="mb-4 flex items-center gap-3 text-purple-300">
+            <i class="fa-solid fa-language text-2xl"></i>
+            <h3 class="text-lg font-semibold text-white">Languages</h3>
+          </div>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <div class="mb-1 flex justify-between"><span>English</span><span class="text-slate-400">Intermediate</span></div>
+              <div class="h-2 overflow-hidden rounded-full bg-slate-800"><div class="h-full w-[60%] rounded-full bg-gradient-to-r from-cyan-400 to-purple-500"></div></div>
+            </li>
+            <li>
+              <div class="mb-1 flex justify-between"><span>Chinese (4 Skills)</span><span class="text-slate-400">Intermediate</span></div>
+              <div class="h-2 overflow-hidden rounded-full bg-slate-800"><div class="h-full w-[60%] rounded-full bg-gradient-to-r from-cyan-400 to-purple-500"></div></div>
+            </li>
+            <li>
+              <div class="mb-1 flex justify-between"><span>Burmese</span><span class="text-slate-400">Native</span></div>
+              <div class="h-2 overflow-hidden rounded-full bg-slate-800"><div class="h-full w-full rounded-full bg-gradient-to-r from-cyan-400 to-purple-500"></div></div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="mx-auto max-w-6xl px-4 py-20">
+      <h2 class="mb-2 text-3xl font-bold">Contact</h2>
+      <p class="mb-10 text-slate-400">Let’s build something that glows.</p>
+      <form id="contact-form" class="neon-card mx-auto max-w-xl space-y-4 rounded-2xl p-6 md:p-8" novalidate>
+        <div>
+          <label for="name" class="mb-1 block text-sm">Name</label>
+          <input id="name" name="name" required class="w-full rounded-lg border border-slate-700 px-3 py-2" placeholder="Your name" />
+        </div>
+        <div>
+          <label for="email" class="mb-1 block text-sm">Email</label>
+          <input id="email" name="email" type="email" required class="w-full rounded-lg border border-slate-700 px-3 py-2" placeholder="you@example.com" />
+        </div>
+        <div>
+          <label for="message" class="mb-1 block text-sm">Message</label>
+          <textarea id="message" name="message" rows="4" required class="w-full rounded-lg border border-slate-700 px-3 py-2" placeholder="Tell me about your project"></textarea>
+        </div>
+        <p id="form-status" class="hidden text-sm text-cyan-300" role="status"></p>
+        <button type="submit" class="w-full rounded-full bg-gradient-to-r from-cyan-400 to-purple-500 py-3 font-semibold text-slate-900 transition hover:scale-[1.02] hover:shadow-glow">
+          Send Message
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- start Footer -->
+  <footer class="border-t border-slate-800 py-8 text-center text-sm text-slate-500">
+    <p>&copy; <span id="year"></span> Sai Zaw Lin Phyo. Crafted with Tailwind, jQuery &amp; a little neon.</p>
+  </footer>
+  <!-- end Footer -->
+
+  <!-- live chat -->
+  <div class="fixed bottom-5 right-5 z-[100]">
+    <div id="chat-panel" class="chat-panel mb-3 hidden w-[min(92vw,20rem)] overflow-hidden rounded-2xl border border-cyan-400/30 bg-slate-900/90 shadow-glow-lg backdrop-blur-xl">
+      <div class="flex items-center justify-between bg-gradient-to-r from-cyan-500/20 to-purple-500/20 px-4 py-3">
+        <div class="flex items-center gap-2">
+          <span class="pulse-dot h-2.5 w-2.5 rounded-full bg-cyan-400"></span>
+          <div>
+            <p class="text-sm font-semibold">Live Chat</p>
+            <p class="text-[10px] text-slate-400">Socket.io / Firebase demo</p>
+          </div>
+        </div>
+        <button id="chat-close" class="text-slate-400 hover:text-white" aria-label="Minimize chat"><i class="fa-solid fa-minus"></i></button>
+      </div>
+      <div id="chat-log" class="h-56 space-y-2 overflow-y-auto px-3 py-3 text-sm" aria-live="polite">
+        <p class="rounded-lg bg-slate-800 px-3 py-2 text-slate-300 msg-in">Hi — this widget simulates realtime messaging. Type a note below.</p>
+      </div>
+      <form id="chat-form" class="flex gap-2 border-t border-slate-800 p-3">
+        <input id="chat-input" class="flex-1 rounded-lg border border-slate-700 px-3 py-2 text-sm" placeholder="Say hello…" autocomplete="off" />
+        <button type="submit" class="rounded-lg bg-cyan-400 px-3 text-slate-900" aria-label="Send chat"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+    <button id="chat-toggle" class="ml-auto flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-cyan-400 to-purple-500 text-xl text-slate-900 shadow-glow-lg transition hover:scale-110" aria-label="Open live chat" aria-expanded="false">
+      <i class="fa-solid fa-comment-dots"></i>
+    </button>
+  </div>
+  <!-- live chat -->
+
+</body>
+</html>
